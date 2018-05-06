@@ -1,5 +1,3 @@
-# Logging
-
 When writing and debugging an application that uses the `jenkins-rest` library,
 it can be useful to activate logging and trace HTTP transactions.
 For these cases, pass a logging framework to the `JenkinsClient` builder modules list.
