@@ -30,7 +30,7 @@ RequestStatus status = client.api().jobsApi().create(null, "folder-1", folderCon
 The first argument to the `create` method is the name of the folder in which to create an item.
 To create an item in the root folder, simply pass null as the first argument.
 The second argument is the name of the item to create, and the last element is the XML configration for the item.
-in this case, the item is a folder, so the XML configuration is thus that of a folder.
+In this case, the item is a folder, so the XML configuration is thus that of a folder.
 
 Folders can be nested:
 
