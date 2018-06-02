@@ -13,8 +13,7 @@ void dealWithErrors(String msg, List<Error> errors) {
     }
 }
 
-// Assume a folder called f1 already exists at the root of Jenkins
-// String folderConfig = new URL(System.getenv("JENKINS_REST_ENDPOINT")+"/job/f1/config.xml").text
+// Read the configuration files (previously obtained with curl or other)
 String folderConfig = new File("folder.xml").text
 String jobConfig = new File("job.xml").text
 
