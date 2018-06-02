@@ -16,23 +16,7 @@ void dealWithErrors(String msg, List<Error> errors) {
     }
 }
 
-String config = '''<project>
-  <actions/>
-  <description>HelloWorld</description>
-  <keepDependencies>false</keepDependencies>
-  <properties/>
-  <scm class="hudson.scm.NullSCM"/>
-  <canRoam>true</canRoam>
-  <disabled>false</disabled>
-  <blockBuildWhenDownstreamBuilding>false</blockBuildWhenDownstreamBuilding>
-  <blockBuildWhenUpstreamBuilding>false</blockBuildWhenUpstreamBuilding>
-  <triggers/>
-  <concurrentBuild>false</concurrentBuild>
-  <builders/>
-  <publishers/>
-  <buildWrappers/>
-</project>
-'''
+String config = new File("job.xml").text
 
 // Create a client instance
 JenkinsClient client = JenkinsClient.builder().build()
