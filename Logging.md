@@ -4,7 +4,7 @@ For these cases, pass a logging framework to the `JenkinsClient` builder modules
 For example using SLF4J, this can be done like so:
 
 ```groovy
-@Grab(group='com.cdancy', module='jenkins-rest', version='0.0.8')
+@Grab(group='com.cdancy', module='jenkins-rest', version='0.0.11')
 @Grab(group='org.apache.jclouds.driver', module='jclouds-slf4j', version='2.1.0')
 @Grab(group='org.slf4j', module='slf4j-log4j12', version='1.7.25')
 
@@ -51,14 +51,14 @@ println(jc.api().systemApi().systemInfo())
 
 ### Determining logger versions
 
-Determine the version to use for the `jclouds-slf4j` and `slf4j-log4j12` modules by looking at the `jenkins-rest` `testCompile` dependencies
+Determine the version to use for the `jclouds-slf4j` and `slf4j-log4j12` modules by looking at the `jenkins-rest` `testCompile` dependencies.
 
 For example:
 
 ```bash
 $ git clone https://github.com/cdancy/jenkins-rest
 ...
-$ git checkout v0.0.8
+$ git checkout v0.0.11
 $ ./gradlew dependencies --configuration testCompile | grep "jclouds-slf4j\|slf4j-api"
 +--- org.apache.jclouds.driver:jclouds-slf4j:2.1.0
 |    +--- org.slf4j:slf4j-api:1.7.2 -> 1.7.25
