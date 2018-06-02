@@ -1,6 +1,6 @@
 # Jenkins REST User Guide
 
-This User Guide complements the jenkins-rest [README.md](http://github.com/cdancy/jenkins-rest/README.md) file
+This User Guide complements the jenkins-rest [README.md](http://github.com/cdancy/jenkins-rest/blob/master/README.md) file
 and the [javadocs](http://cdancy.github.io/jenkins-rest/docs/javadoc/).
 
 The User Guide will evolve as time permits or user interest in contributing to it materializes.
