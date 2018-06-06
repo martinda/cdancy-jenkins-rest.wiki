@@ -50,7 +50,7 @@ The above will result in the following URL to `myJob`: `http://host/job/folder-1
 Note that the jenkins-rest library takes care of adding the `job/` prefixes to the items, and users do not need to pass them
 when calling the APIs.
 
-A complete example can be found in [FolderExample.groovy](FolderExample.groovy).
+A complete example can be found in [FolderExample.groovy](folders/FolderExample.groovy).
 
 With a live instance of Jenkins running, the example can be executed like so:
 
