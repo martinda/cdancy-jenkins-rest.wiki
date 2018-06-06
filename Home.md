@@ -9,7 +9,7 @@ User Guide last updated for version 0.0.11.
 
 ## Table of Contents
 
-* [Logging HTTP transactions](logging/Logging.md)
-* [Running a build and waiting for the result](tracking-build/RunningABuild.md)
-* [Using folders](folders/UsingFolders)
+* [[Logging HTTP transactions|Logging]]
+* [[Running a build and waiting for the result|RunningABuild]]
+* [[Using folders|UsingFolders]]
 
