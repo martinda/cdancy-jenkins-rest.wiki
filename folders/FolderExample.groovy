@@ -23,17 +23,17 @@ JenkinsClient client = JenkinsClient.builder().build()
 // Create a folder
 RequestStatus status = client.api().jobsApi().create(null, "folder-1", folderConfig)
 dealWithErrors("Unable to create folder", status.errors())
-println("Folder successfuly created")
+println("Folder created successfully")
 
 // Create a nested folder
 status = client.api().jobsApi().create("folder-1", "folder-2", folderConfig)
 dealWithErrors("Unable to create folder", status.errors())
-println("Folder successfuly created")
+println("Folder created successfully")
 
 // Create a job inside the nested folders
 status = client.api().jobsApi().create("folder-1/folder-2", "myJob", jobConfig)
 dealWithErrors("Unable to create myJob", status.errors())
-println("Job successfuly created")
+println("Job created successfully")
 
 // Clean up
 status = client.api().jobsApi().delete("folder-1/folder-2", "myJob")
